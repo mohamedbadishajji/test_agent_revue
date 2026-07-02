@@ -1,6 +1,10 @@
 import os
 
-PASSWORD = os.environ.get("PASSWORD")
+PASSWORD = os.environ.get('PASSWORD') or (_ for _ in ()).throw(EnvironmentError('La variable PASSWORD doit etre definie'))
+```
+
+---
+*Commentaire généré automatiquement par l'Agent IA de Revue de Code — Smartovate LTD*
 ```
 
 ---
