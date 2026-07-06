@@ -10,3 +10,13 @@ custom_instructions: |
 languages_enabled:
   - python
   - javascript
+  - typescript
+  - java
+  - go
+  - php
+  - ruby
+  - csharp
+  - swift
+  - kotlin
+  - c
+  - cpp
