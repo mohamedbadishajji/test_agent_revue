@@ -28,3 +28,4 @@ fn parse_user_input(input: &str) -> i32 {
 fn main() {
     println!("Application démarrée");
 }
+
